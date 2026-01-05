@@ -5,76 +5,195 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Varad Naik | Data Engineer Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-        .gradient-bg { background: linear-gradient(135deg, #1a3668 0%, #2e74b5 100%); }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050816; }
+        .glass { background: rgba(17, 25, 40, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.125); }
+        .text-gradient { background: linear-gradient(to right, #60a5fa, #3b82f6, #9333ea); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .btn-primary { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); transition: all 0.3s ease; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -10px #3b82f6; }
+        .project-card:hover .project-overlay { opacity: 1; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050816; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="text-gray-200">
 
-    <header class="gradient-bg text-white py-20 px-6 text-center">
-        <h1 class="text-5xl font-bold mb-4">VARAD NAIK</h1>
-        <p class="text-xl opacity-90 mb-8">Data Engineer | Snowflake & Matillion Specialist</p>
-        <div class="flex justify-center gap-6 text-2xl">
-            <a href="https://linkedin.com/in/varad-naik-35a41b232/" class="hover:text-blue-300 transition"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/VARADNAIK024" class="hover:text-blue-300 transition"><i class="fab fa-github"></i></a>
-            <a href="mailto:varadnaik949@gmail.com" class="hover:text-blue-300 transition"><i class="fas fa-envelope"></i></a>
+    <nav class="fixed w-full z-50 glass py-4 px-6 flex justify-between items-center">
+        <div class="text-xl font-extrabold tracking-tighter">VARAD<span class="text-blue-500">NAIK</span></div>
+        <div class="space-x-8 hidden md:flex text-sm font-medium">
+            <a href="#about" class="hover:text-blue-400 transition">About</a>
+            <a href="#skills" class="hover:text-blue-400 transition">Stack</a>
+            <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+            <a href="#certs" class="hover:text-blue-400 transition">Certificates</a>
         </div>
-    </header>
+        <a href="mailto:varadnaik949@gmail.com" class="btn-primary px-5 py-2 rounded-full text-sm font-bold">Hire Me</a>
+    </nav>
 
-    <section class="max-w-5xl mx-auto py-16 px-6">
-        <h2 class="text-3xl font-bold text-center text-[#1a3668] mb-12">Technical Stack</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div class="p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition">
-                <i class="fas fa-snowflake text-4xl text-blue-400 mb-4"></i>
-                <h3 class="font-bold">Snowflake</h3>
-            </div>
-            <div class="p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition">
-                <i class="fas fa-project-diagram text-4xl text-blue-600 mb-4"></i>
-                <h3 class="font-bold">Matillion ETL</h3>
-            </div>
-            <div class="p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition">
-                <i class="fab fa-python text-4xl text-yellow-500 mb-4"></i>
-                <h3 class="font-bold">Python</h3>
-            </div>
-            <div class="p-6 bg-white shadow-lg rounded-xl hover:scale-105 transition">
-                <i class="fas fa-cloud text-4xl text-orange-500 mb-4"></i>
-                <h3 class="font-bold">AWS</h3>
+    <section id="about" class="pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col items-center text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 glass rounded-full text-xs font-semibold text-blue-400 tracking-wide uppercase">
+            Available for New Opportunities
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+            Architecting <span class="text-gradient">Data Pipelines</span> <br>for the Future.
+        </h1>
+        <p class="text-gray-400 max-w-2xl text-lg mb-10">
+            Data Engineer with 8+ months of experience at <span class="text-white">Snap Analytics</span>. 
+            Specializing in Snowflake, Matillion, and AWS to build scalable infrastructure.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="https://linkedin.com/in/varad-naik-35a41b232/" class="glass px-8 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-white/10">
+                <i class="fab fa-linkedin text-blue-500"></i> LinkedIn
+            </a>
+            <a href="https://github.com/VARADNAIK024" class="glass px-8 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-white/10">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-[#030612]">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-center text-3xl font-bold mb-16">Technical <span class="text-blue-500">Ecosystem</span></h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="glass p-8 rounded-3xl text-center">
+                    <i class="fas fa-snowflake text-4xl text-blue-400 mb-4"></i>
+                    <h4 class="font-bold">Snowflake</h4>
+                    <p class="text-xs text-gray-500 mt-2">DW & Modeling</p>
+                </div>
+                <div class="glass p-8 rounded-3xl text-center">
+                    <i class="fas fa-project-diagram text-4xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold">Matillion</h4>
+                    <p class="text-xs text-gray-500 mt-2">ETL/ELT Logic</p>
+                </div>
+                <div class="glass p-8 rounded-3xl text-center">
+                    <i class="fab fa-python text-4xl text-yellow-500 mb-4"></i>
+                    <h4 class="font-bold">Python</h4>
+                    <p class="text-xs text-gray-500 mt-2">Pandas & Automation</p>
+                </div>
+                <div class="glass p-8 rounded-3xl text-center">
+                    <i class="fas fa-database text-4xl text-green-500 mb-4"></i>
+                    <h4 class="font-bold">SQL</h4>
+                    <p class="text-xs text-gray-500 mt-2">Performance Tuning</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="bg-white py-16 px-6">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold text-center text-[#1a3668] mb-12">Featured Projects</h2>
-            <div class="grid md:grid-cols-2 gap-10">
-                <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition">
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Zomato Sales Insights</h3>
-                        <p class="text-gray-600 mb-4">Interactive Power BI dashboard and SQL views to track regional growth and customer behavior KPIs.</p>
-                        <div class="flex gap-2">
-                            <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs">Power BI</span>
-                            <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs">SQL</span>
-                        </div>
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12">Featured <span class="text-blue-500">Engineering Projects</span></h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            
+            <div class="glass p-8 rounded-3xl group relative overflow-hidden transition-all hover:border-blue-500/50">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold">Zomato Sales Insights</h3>
+                    <a href="https://github.com/VARADNAIK024/Pizza_sales_SQL" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mb-6">Designed dynamic Power BI dashboards with Advanced DAX and SQL integration for operational efficiency.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">POWER BI</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">SQL</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">DAX</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-3xl group relative overflow-hidden transition-all hover:border-blue-500/50">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold">Google Play Store Analysis</h3>
+                    <a href="https://github.com/VARADNAIK024/Google_Playstore_EDA" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mb-6">Analyzed 10,000+ app records using Python/Pandas to identify pricing trends and market optimization strategies.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-yellow-400">PYTHON</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-yellow-400">EDA</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-yellow-400">PANDAS</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-3xl group relative overflow-hidden transition-all hover:border-blue-500/50">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold text-white">Telecom Churn Analysis</h3>
+                    <a href="https://github.com/VARADNAIK024/Telecom_Churn_EDA" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mb-6">Conducted churn analysis to identify high-risk customer segments and recommended data-driven retention factors.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">NUMPY</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">SEABORN</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-3xl group relative overflow-hidden transition-all hover:border-blue-500/50">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold">Pizza Sales Analytics</h3>
+                    <a href="https://github.com/VARADNAIK024/Pizza_sales_SQL" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mb-6">Optimized inventory and marketing strategies by identifying peak hours and top-selling products using MySQL.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-purple-400">MYSQL</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-purple-400">EXCEL</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="certs" class="py-20 bg-[#030612] px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Professional <span class="text-blue-500">Badges</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+                <div class="glass p-6 rounded-2xl flex items-center gap-4">
+                    <i class="fas fa-certificate text-blue-500 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">Matillion Associate</h5>
+                        <p class="text-gray-500 text-xs">Cloud Data Orchestration</p>
                     </div>
                 </div>
-                <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition">
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Google Play Analysis</h3>
-                        <p class="text-gray-600 mb-4">Python-based exploratory data analysis on 10k+ records to identify pricing elasticity and trends.</p>
-                        <div class="flex gap-2">
-                            <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs">Python</span>
-                            <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs">Pandas</span>
-                        </div>
+                <div class="glass p-6 rounded-2xl flex items-center gap-4 border-l-4 border-blue-500">
+                    <i class="fab fa-python text-yellow-500 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">Python for Data Science</h5>
+                        <p class="text-gray-500 text-xs">IBM Professional Certification</p>
+                    </div>
+                </div>
+                <div class="glass p-6 rounded-2xl flex items-center gap-4">
+                    <i class="fas fa-robot text-purple-500 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">AI & Analytics</h5>
+                        <p class="text-gray-500 text-xs">Itvedant Education</p>
+                    </div>
+                </div>
+                <div class="glass p-6 rounded-2xl flex items-center gap-4">
+                    <i class="fas fa-chart-pie text-blue-300 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">Power BI Specialization</h5>
+                        <p class="text-gray-500 text-xs">Business Intelligence</p>
+                    </div>
+                </div>
+                <div class="glass p-6 rounded-2xl flex items-center gap-4 border-l-4 border-blue-500">
+                    <i class="fas fa-database text-green-500 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">Advanced MySQL</h5>
+                        <p class="text-gray-500 text-xs">Database Optimization</p>
+                    </div>
+                </div>
+                <div class="glass p-6 rounded-2xl flex items-center gap-4">
+                    <i class="fas fa-brain text-red-500 text-2xl"></i>
+                    <div>
+                        <h5 class="font-bold">Machine Learning</h5>
+                        <p class="text-gray-500 text-xs">Algorithm Development</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="py-10 text-center text-gray-500 text-sm">
-        &copy; 2026 Varad Naik. Built with Tailwind CSS.
+    <footer class="py-12 border-t border-white/5 text-center">
+        <p class="text-gray-500 text-xs mb-4 uppercase tracking-widest">&copy; 2026 Designed & Developed by Varad Naik</p>
+        <div class="flex justify-center gap-6">
+            <a href="https://linkedin.com/in/varad-naik-35a41b232/" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+            <a href="https://github.com/VARADNAIK024" class="text-gray-400 hover:text-white transition"><i class="fab fa-github text-xl"></i></a>
+        </div>
     </footer>
 
 </body>
