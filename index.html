@@ -14,12 +14,10 @@
         .btn-primary { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); transition: all 0.3s ease; }
         .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -10px #3b82f6; }
         
-        /* Neon Skill Glows */
         .skill-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative; overflow: hidden; }
         .skill-card:hover { transform: translateY(-10px); border-color: rgba(59, 130, 246, 0.5); }
         .skill-card:hover .icon-glow { filter: drop-shadow(0 0 12px currentColor); opacity: 1; }
         
-        /* Timeline Glow */
         .timeline-dot { box-shadow: 0 0 15px rgba(59, 130, 246, 0.8); }
         
         ::-webkit-scrollbar { width: 8px; }
@@ -48,8 +46,8 @@
             Architecting <span class="text-gradient">Data Pipelines</span> <br>for the Future.
         </h1>
         <p class="text-gray-400 max-w-2xl text-lg mb-10">
-            Data Engineer with 8+ months of experience at <span class="text-white font-bold">Snap Analytics</span>. 
-            Specializing in Snowflake, Matillion, and AWS to build scalable infrastructure.
+            Data Engineer with <span class="text-white font-bold">7+ months of experience</span> at <span class="text-white font-bold">Snap Analytics</span>. 
+            Specializing in Snowflake, dbt, Airflow, and Matillion to build scalable cloud infrastructure.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="https://linkedin.com/in/varad-naik-35a41b232/" class="glass px-8 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-white/10 transition">
@@ -73,30 +71,30 @@
                     <div class="glass p-6 rounded-2xl border-l-4 border-blue-500 hover:bg-white/5 transition">
                         <div class="flex flex-col md:flex-row justify-between mb-4">
                             <h3 class="text-xl font-bold text-white">Data Engineer</h3>
-                            <span class="text-blue-400 text-sm font-bold">June 2025 - Present</span>
+                            <span class="text-blue-400 text-sm font-bold">June 2024 - Present</span>
                         </div>
                         <p class="text-blue-200 font-semibold mb-3">Snap Analytics · Full-time</p>
                         <ul class="text-sm text-gray-400 space-y-2 list-disc ml-4">
-                            <li>Developing end-to-end data pipelines using <strong>Matillion ETL</strong> for Snowflake.</li>
-                            <li>Optimizing <strong>SQL transformations</strong> and managing cloud data warehouse resources.</li>
-                            <li>Collaborating on <strong>AWS-based</strong> data architecture solutions.</li>
+                            <li>Building automated data pipelines using <strong>Matillion ETL</strong> and <strong>Apache Airflow</strong> for orchestration.</li>
+                            <li>Implementing <strong>dbt</strong> for modular SQL modeling and automated testing in Snowflake.</li>
+                            <li>Optimizing <strong>SQL transformations</strong> and managing cloud data warehouse performance.</li>
+                            <li>Maintaining data integrity and monitoring pipeline health across <strong>AWS</strong> cloud infrastructure.</li>
                         </ul>
                     </div>
                 </div>
-
 
                 <div class="relative">
                     <div class="absolute -left-[41px] top-1 w-4 h-4 bg-purple-600 rounded-full"></div>
                     <div class="glass p-6 rounded-2xl border-l-4 border-purple-500 hover:bg-white/5 transition">
                         <div class="flex flex-col md:flex-row justify-between mb-4">
                             <h3 class="text-xl font-bold text-white">Data Science Intern</h3>
-                            <span class="text-purple-400 text-sm font-bold">Aug 24 - May 25 </span>
+                            <span class="text-purple-400 text-sm font-bold">Aug 2023 - May 2024</span>
                         </div>
                         <p class="text-purple-200 font-semibold mb-3">Itvedant Education Pvt. Ltd.</p>
                         <ul class="text-sm text-gray-400 space-y-2 list-disc ml-4">
-                            <li>Explored Advanced <strong>Python</strong> for data manipulation and analysis.</li>
-                            <li>Built Projects on Python Libraries and conducted <strong>Exploratory Data Analysis (EDA)</strong>.</li>
-                            <li>Gained hands-on experience with SQL for database management and Power BI for visualization.</li>
+                            <li>Leveraged <strong>Python</strong> for data manipulation, EDA, and statistical analysis.</li>
+                            <li>Gained hands-on experience with SQL for database management and <strong>Power BI</strong> for visualization.</li>
+                            <li>Developed predictive models and data cleaning scripts for unstructured datasets.</li>
                         </ul>
                     </div>
                 </div>
@@ -105,29 +103,52 @@
     </section>
 
     <section id="skills" class="py-20 bg-[#030612]">
-        <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-7xl mx-auto px-6">
             <h2 class="text-center text-3xl font-bold mb-16">Technical <span class="text-blue-500">Ecosystem</span></h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <div class="glass skill-card p-8 rounded-3xl text-center border-white/5">
-                    <i class="fas fa-snowflake icon-glow text-4xl text-blue-400 mb-4 transition-all"></i>
-                    <h4 class="font-bold">Snowflake</h4>
-                    <p class="text-xs text-gray-500 mt-2">Cloud DW</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+                
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fas fa-snowflake icon-glow text-4xl mb-4 transition-all" style="color: #00B7FF;"></i>
+                    <h4 class="font-bold text-sm">Snowflake</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Cloud DW</p>
                 </div>
-                <div class="glass skill-card p-8 rounded-3xl text-center border-white/5">
-                    <i class="fas fa-project-diagram icon-glow text-4xl text-blue-600 mb-4 transition-all"></i>
-                    <h4 class="font-bold">Matillion</h4>
-                    <p class="text-xs text-gray-500 mt-2">ETL/ELT Logic</p>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fas fa-terminal icon-glow text-4xl mb-4 transition-all" style="color: #FF694B;"></i>
+                    <h4 class="font-bold text-sm">DBT</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Modeling</p>
                 </div>
-                <div class="glass skill-card p-8 rounded-3xl text-center border-white/5">
-                    <i class="fab fa-python icon-glow text-4xl text-yellow-500 mb-4 transition-all"></i>
-                    <h4 class="font-bold">Python</h4>
-                    <p class="text-xs text-gray-500 mt-2">Pandas & ML</p>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fas fa-wind icon-glow text-4xl mb-4 transition-all" style="color: #017CEE;"></i>
+                    <h4 class="font-bold text-sm">Airflow</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Orchestration</p>
                 </div>
-                <div class="glass skill-card p-8 rounded-3xl text-center border-white/5">
-                    <i class="fas fa-database icon-glow text-4xl text-green-500 mb-4 transition-all"></i>
-                    <h4 class="font-bold">SQL</h4>
-                    <p class="text-xs text-gray-500 mt-2">Optimization</p>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fas fa-project-diagram icon-glow text-4xl mb-4 transition-all" style="color: #3162FA;"></i>
+                    <h4 class="font-bold text-sm">Matillion</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">ELT Logic</p>
                 </div>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fab fa-aws icon-glow text-4xl mb-4 transition-all" style="color: #FF9900;"></i>
+                    <h4 class="font-bold text-sm">AWS</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Cloud Infra</p>
+                </div>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fab fa-python icon-glow text-4xl mb-4 transition-all" style="color: #FFD43B;"></i>
+                    <h4 class="font-bold text-sm">Python</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Pandas & ML</p>
+                </div>
+
+                <div class="glass skill-card p-6 rounded-3xl text-center border-white/5">
+                    <i class="fas fa-database icon-glow text-4xl mb-4 transition-all" style="color: #00FA9A;"></i>
+                    <h4 class="font-bold text-sm">SQL</h4>
+                    <p class="text-[10px] text-gray-500 mt-2">Optimization</p>
+                </div>
+
             </div>
         </div>
     </section>
@@ -137,25 +158,27 @@
         <div class="grid md:grid-cols-2 gap-8">
             <div class="glass p-8 rounded-3xl group transition-all hover:border-blue-500/50">
                 <div class="flex justify-between items-start mb-4">
-                    <h3 class="text-xl font-bold">Zomato Sales Insights</h3>
-                    <a href="https://github.com/VARADNAIK024/Pizza_sales_SQL" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                    <h3 class="text-xl font-bold">Cloud Data Ingestion</h3>
+                    <a href="https://github.com/VARADNAIK024" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
                 </div>
-                <p class="text-gray-400 text-sm mb-6">Designed dynamic Power BI dashboards with Advanced DAX and SQL integration.</p>
+                <p class="text-gray-400 text-sm mb-6">Automated ELT pipelines moving Azure Blob storage data to Snowflake using Matillion & dbt.</p>
                 <div class="flex flex-wrap gap-2">
-                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">POWER BI</span>
-                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">DAX</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">SNOWFLAKE</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">MATILLION</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-blue-400">DBT</span>
                 </div>
             </div>
 
             <div class="glass p-8 rounded-3xl group transition-all hover:border-blue-500/50">
                 <div class="flex justify-between items-start mb-4">
-                    <h3 class="text-xl font-bold text-white">Telecom Churn Analysis</h3>
-                    <a href="https://github.com/VARADNAIK024/Telecom_Churn_EDA" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
+                    <h3 class="text-xl font-bold text-white">Zomato Sales Insights</h3>
+                    <a href="https://github.com/VARADNAIK024/Pizza_sales_SQL" class="text-gray-400 hover:text-white"><i class="fab fa-github text-2xl"></i></a>
                 </div>
-                <p class="text-gray-400 text-sm mb-6">Conducted churn analysis using Numpy and Seaborn to identify high-risk segments.</p>
+                <p class="text-gray-400 text-sm mb-6">Built complex SQL reconciliation scripts and dynamic Power BI dashboards with Advanced DAX.</p>
                 <div class="flex flex-wrap gap-2">
-                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">NUMPY</span>
-                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">SEABORN</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">SQL</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">POWER BI</span>
+                    <span class="text-[10px] font-bold px-3 py-1 glass rounded-full text-green-400">DAX</span>
                 </div>
             </div>
         </div>
